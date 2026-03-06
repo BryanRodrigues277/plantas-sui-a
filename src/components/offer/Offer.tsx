@@ -2,7 +2,7 @@ import { useRef, useEffect, useState, memo } from 'react';
 import { Check } from 'lucide-react';
 import { useIntersectionObserver } from '../../hooks/useIntersectionObserver';
 
-const CHECKOUT_URL = 'https://pay.hotmart.com/I104781773S?checkoutMode=10';
+const CHECKOUT_URL = 'https://pay.hotmart.com/O104784135P?checkoutMode=10';
 
 function Offer() {
   const offerRef = useRef<HTMLDivElement>(null);

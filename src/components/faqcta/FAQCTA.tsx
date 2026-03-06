@@ -1,4 +1,4 @@
-const CHECKOUT_URL = 'https://pay.hotmart.com/I104781773S?checkoutMode=10';
+const CHECKOUT_URL = 'https://pay.hotmart.com/O104784135P?checkoutMode=10';
 
 export default function FAQCTA() {
   return (
